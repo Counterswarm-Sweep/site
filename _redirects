@@ -6,13 +6,13 @@
 /research/behind-the-gitlab-rce-a-depthfirst-journey-into-the-ruby-ecosystem /research/behind-gitlab-rce-ruby-analysis/ 301
 /research/going-depthfirst-achieving-gitlab-rce-via-two-ruby-memory-corruption-vulnerabilities /research/gitlab-rce-ruby-memory-corruption/ 301
 /legal/terms-of-service-2026-01-30 /legal/terms-conditions/ 301
-/legal/terms-of-service /legal/terms-conditions/ 301
 /agentic-pentesting /agentic-pentesting/ 301
 /blog /blog/ 301
 /book-a-demo /book-a-demo/ 301
 /code /code/ 301
 /dependency-firewall /dependency-firewall/ 301
 /legal/privacy-policy /legal/privacy-policy/ 301
+/legal/product-privacy-policy /legal/product-privacy-policy/ 301
 /legal/terms-conditions /legal/terms-conditions/ 301
 /platform /platform/ 301
 /post/2026-the-year-cyberattacks-became-autonomous /post/2026-the-year-cyberattacks-became-autonomous/ 301
@@ -54,3 +54,4 @@
 /solutions/financial-institutions /solutions/financial-institutions/ 301
 /solutions/growth-startups /solutions/growth-startups/ 301
 /supply-chain /supply-chain/ 301
+/legal/terms-of-service /legal/terms-of-service/ 301
