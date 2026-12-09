@@ -1,0 +1,4 @@
+Contact: mailto:founder@counterswarm.si
+Expires: 2027-12-09T00:00:00Z
+Preferred-Languages: en
+Canonical: https://counterswarm.si/.well-known/security.txt
